@@ -1,0 +1,19 @@
+# Java build artifacts
+*.class
+/bin/
+/out/
+/target/
+/build/
+
+# IDE files
+/.idea/
+/.vscode/
+*.iml
+
+# Gradle/Maven caches
+/.gradle/
+**/logs/
+*.log
+
+# OS files
+.DS_Store
